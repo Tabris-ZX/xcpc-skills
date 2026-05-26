@@ -1,0 +1,4 @@
+interface:
+  display_name: "XCPC Assistant"
+  short_description: "Solve, debug, review, and stress-test competitive programming problems."
+  default_prompt: "Use $xcpc-skill to solve this competitive programming problem. Include the key observation, algorithm, correctness proof, complexity analysis, contest-ready C++17 code, and important corner cases."
